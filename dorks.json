@@ -1,0 +1,42 @@
+[
+  {
+    "name": "OpenAI API Key",
+    "dork": "sk-proj-",
+    "description": "Standard OpenAI project API key pattern"
+  },
+  {
+    "name": "OpenAI API Key (Legacy)",
+    "dork": "sk-[a-zA-Z0-9]{48}",
+    "description": "Legacy OpenAI API key pattern"
+  },
+  {
+    "name": "Anthropic API Key",
+    "dork": "sk-ant-api03-",
+    "description": "Anthropic Claude API key pattern"
+  },
+  {
+    "name": "Google Gemini API Key",
+    "dork": "AIzaSy",
+    "description": "Google Cloud/Gemini API key pattern"
+  },
+  {
+    "name": "HuggingFace User Access Token",
+    "dork": "hf_[a-zA-Z0-9]{34}",
+    "description": "HuggingFace fine-grained or user token"
+  },
+  {
+    "name": "AWS Access Key ID",
+    "dork": "AKIA[0-9A-Z]{16}",
+    "description": "AWS Access Key ID"
+  },
+  {
+    "name": "Generic .env file",
+    "dork": "filename:.env",
+    "description": "Environment variable files often containing secrets"
+  },
+  {
+    "name": "Generic RSA Private Key",
+    "dork": "-----BEGIN RSA PRIVATE KEY-----",
+    "description": "Private SSH/RSA keys"
+  }
+]

@@ -1,0 +1,101 @@
+# DorkScout - High-Impact GitHub Dorks
+# Lines starting with # are comments
+
+# AWS Credentials
+filename:.env AWS_ACCESS
+filename:.env AWS_SECRET
+AKIAIOSFODNN7EXAMPLE
+AKIA
+aws_access_key_id
+aws_secret_access_key
+
+# Database Connection Strings
+filename:.env DATABASE_URL
+filename:.env DB_PASSWORD
+filename:.env DB_HOST
+filename:.env DB_USER
+filename:config/database.yml
+filename:database.yml password
+"mongodb://"
+"mysql://"
+"postgres://"
+"redis://"
+
+# Private Keys
+filename:id_rsa
+filename:id_dsa
+filename:.ssh/id_rsa
+filename:.ssh/id_dsa
+-----BEGIN RSA PRIVATE KEY-----
+-----BEGIN OPENSSH PRIVATE KEY-----
+-----BEGIN DSA PRIVATE KEY-----
+-----BEGIN EC PRIVATE KEY-----
+-----BEGIN PGP PRIVATE KEY BLOCK-----
+
+# API Keys & Tokens
+filename:.env API_KEY
+filename:.env API_SECRET
+filename:.env TOKEN
+api_key
+api_secret
+auth_token
+bearer_token
+private_key
+secret_key
+
+# Configuration Files with Secrets
+filename:.htpasswd
+filename:.npmrc _auth
+filename:.pypirc password
+filename:web.config connectionString
+filename:settings.py SECRET_KEY
+filename:config.php password
+filename:config.json password
+filename:credentials.json
+filename:credentials.xml
+
+# Cloud Provider Configs
+filename:.boto
+filename:s3cfg
+filename:passwd-s3fs
+filename:.dockercfg
+filename:.docker/config.json
+filename:.aws/credentials
+
+# High-Value File Extensions
+extension:pem private
+extension:ppk private
+extension:key private
+extension:p12 password
+extension:pfx password
+
+# CI/CD Secrets
+filename:.travis.yml api_key
+filename:.github/workflows secrets
+filename:appveyor.yml api_key
+CIRCLE_TOKEN
+TRAVIS_API_TOKEN
+HEROKU_API_KEY
+
+# Generic Secret Patterns
+"password" filename:config
+"secret" filename:config
+"token" filename:config
+"pwd" filename:config
+"passwd" filename:config
+
+# Internal/Staging Domains
+"internal."
+"staging."
+"dev."
+"test."
+"uat."
+".local"
+".internal"
+
+# Error Messages Leaking Info
+"SQL syntax.*MySQL"
+"Warning.*mysql_.*"
+"Warning.*pg_.*"
+"PostgreSQL.*ERROR"
+"ODBC SQL.*Driver"
